@@ -230,10 +230,12 @@ Training and Testing records
 
 
 Train the model for 300 epochs
+
 <img width="304" height="120" alt="Screenshot 2026-11-30 231013" src="https://github.com/user-attachments/assets/3b2177de-cafb-465d-801b-ef37e3255d31" />
 
 
 Evaluation
+
 <img width="243" height="71" alt="Screenshot 2026-11-30 231036" src="https://github.com/user-attachments/assets/313215fe-84b5-4b90-854f-29d20aec426d" />
 
 

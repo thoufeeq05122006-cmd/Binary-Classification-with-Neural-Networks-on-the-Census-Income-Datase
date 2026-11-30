@@ -1,7 +1,3 @@
-<img width="255" height="38" alt="Screenshot 2026-11-30 230943" src="https://github.com/user-attachments/assets/891136f7-deab-484d-8384-8011b8b069b9" /># Binary-Classification-with-Neural-Networks-on-the-Census-Income-
-Binary-Classification-with-Neural-Networks-on-the-Census-Income-Dataset
-This project uses a neural network to predict whether a person's income is above or below $50,000 using census data. It processes categorical and numerical features, trains a PyTorch model, and evaluates its performance using loss and accuracy.
-
 ## AIM
 To develop a binary classification neural network model using the Census Income Dataset to predict whether a person's annual income is above or below $50,000.
 
